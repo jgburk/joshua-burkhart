@@ -19,6 +19,7 @@ This repository is my portfolio: each engagement here is organized by the capabi
 - `docs/decisions/` — the recommendation, written after each engagement
 - `data/` — sourced inputs with provenance
 - `analysis/` — notebooks, scripts, and figures
+- `drafts/` — dated drafts of the research paper, pushed for feedback
 - `AGENTS.md` — AI working conventions (canonical)
 - `prompt-log.md` — record of AI sessions that mattered
 - `RESUME.md` — resume

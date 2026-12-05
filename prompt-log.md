@@ -72,3 +72,13 @@ The coding agent wanted to go back and redo work from Stage 2 and I had to redir
 ### Reflection
 
 AI helped me with a lot of the technical steps of the project, to the point that I could point claude code to the assignment github page and it would walk me through which sections it was allowed to automate and which I had to complete myself. I used Claude Opus 5.5 (high) for this assignment. The agent did burn tokens and go off in directions regarding corrections and redoing old work that I found wasteful. I think I could usually catch this within one or two prompts and redirect it. The hand check for hours = q x hours per week x 36 weeks x (1 + 10%)^q matched (99).
+
+## 2026-12-04 — Research paper, first draft
+
+| Date | Tool | What I asked | What I got | What I did with it |
+|---|---|---|---|---|
+| 2026-12-04 | Claude Code (Opus 5.5) | Report the repository and assignment status, confirm the research-paper due date, revise my v6 Word draft for language and style, then cut it to the core argument and grade it; review v7; make the minor fixes as v8; fix the Figure 2 slope mismatch as v9; remove the blank page before References and cut the appendix as v10; convert v10 for a feedback push | Status of the three review branches and open items; the due date from the BUS 620 syllabus (Fri 11-Dec; early-feedback cutoff Fri 4-Dec); a refusal to rewrite or condense the prose, citing the course rule and `AGENTS.md`; a cut map of v6's five core ideas and an estimated rubric grade; a review of v7 (length about 1,430 body words; course concepts no longer named); v8 with the cover date, three stale "item 9" references, one stale sentence, and the file's metadata title fixed; v9 with v6's two sentences explaining Sony's 0.74 slope in Figure 2 restored to its caption, "Figure 3" changed to "Section III.A"; v10 with the page-break paragraph after the Conclusion replaced by a page-break-before on the References heading and Appendix A removed; `drafts/2026-12-04-draft.md` converted from v10 with its text unchanged; four figures exported to `analysis/figures/`; a `drafts/` line in `README.md` | <!-- TODO --> |
+
+### AI disclosure
+
+In my words, 2026-12-04: "I drafted the outline and filled in missing sections that needed research using claude models integrated with MS word. … I had claude generate figures based on the research results. Claude revised the manuscript as well."
