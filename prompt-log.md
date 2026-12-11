@@ -97,4 +97,8 @@ In my words, 2026-12-04: "I drafted the outline and filled in missing sections t
 
 ### Reflection
 
-<!-- TODO: in your own words — where AI helped, where it oversimplified or invented something, and one AI error you caught and how you verified it. -->
+Yes, I used AI for all of those issues, as well as looking for similar data to that I knew to exist (similar companies / asian markets), looking into the actual market timings and understanding the different mechanisms of control in different places. Explaining the reason some companies would be better targets than others for our initial paper trading strategy.
+
+Though I used AI tools to help with formatting, AI tools also made many mistakes in formatting, that I would have to correct by specifically describing the issues I could see. And AI tools would make changes to one or more sections of a documnt without respect for the overall style of it, necessitating my manual review and editing.
+
+AI was stretching my figures to improper dimensions, making the rendered text unreadable. I had to put eyes on and carefully adjust the figures's dimensions, which was very annoying.
