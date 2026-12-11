@@ -19,3 +19,6 @@ Thumbs.db
 *.pem
 secrets/
 private/
+
+# Scratch work (never committed)
+scratch/
