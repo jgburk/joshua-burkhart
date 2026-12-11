@@ -82,3 +82,19 @@ AI helped me with a lot of the technical steps of the project, to the point that
 ### AI disclosure
 
 In my words, 2026-12-04: "I drafted the outline and filled in missing sections that needed research using claude models integrated with MS word. … I had claude generate figures based on the research results. Claude revised the manuscript as well."
+
+## 2026-12-11 — Research paper, final draft and submission
+
+| Date | Tool | What I asked | What I got | What I did with it |
+|---|---|---|---|---|
+| 2026-12-11 | Claude Code (Opus 5.5) | Compare v12 with the assignment page and estimate a grade; add the missing citations in the .docx; find the next weakest part; write my "Honolulu office" argument into Section IV; check style and formatting and regrade; fix the formatting; render PDFs for review; create brief and spec templates; commit, push, and log this session | A gap list and B+ estimate (no answer to the strongest objection, course concepts named late, an off-topic Section V, missing WFE and USCC references, uncited references, the "fourteen" slip, missing repo deliverables); WFE and USCC reference entries and APA first-use citations added to the .docx, saved first as a v13 copy and then into v12; a check showing the caption's 255 equals the USCC table's 286 minus 31 Hong Kong dual listings; a refusal to write the Section IV paragraph, citing the course rule, and a bullet outline of the argument instead; a formatting audit (1" margins, 12-pt Times New Roman, double spacing pass; title page lacked the assignment title; body text likely over four pages) and an A− estimate; the AI-disclosure heading renumbered from VII to VI; the inline " \| " headings converted to run-in headings ending in periods; LibreOffice PDF renders; empty brief and spec templates marked as added after the paper; `scratch/` ignored; the final PDF and figures committed and pushed (`d14f12f`) | Removed Section V; wrote the Section IV paragraph myself from the outline; switched to inline headings; fixed "fourteen" and added the assignment title and an updated date; kept Section II as an introduction to the Section IV argument; restored my " \| " inline headings after the assistant changed them to periods; approved the rendered PDF and uploaded `analysis/research-paper.pdf` to Lamaku |
+
+### Errors caught
+
+- The assistant replaced my " | " inline heading separators with periods as "best practice" without asking; I restored the pipe style and told it not to change it.
+- The assistant first saved its citation edits as a new v13 file instead of editing v12, the paper; I pointed it back to v12.
+- The assistant estimated the body at about five double-spaced pages; I did not cut the abstract.
+
+### Reflection
+
+<!-- TODO: in your own words — where AI helped, where it oversimplified or invented something, and one AI error you caught and how you verified it. -->
